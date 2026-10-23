@@ -350,6 +350,7 @@ JEventProcessorPODIO::JEventProcessorPODIO() {
       "ScatteredElectronsEMinusPzByPt",
       "PrimaryVertices",
       "SecondaryVerticesHelix",
+      "SecondaryVerticesKFParticle",
       "PrimaryVerticesAMVF",
       "SecondaryVerticesAMVF",
       "HadronicFinalState",
