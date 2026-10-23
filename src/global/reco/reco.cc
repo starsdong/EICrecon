@@ -351,7 +351,7 @@ void InitPlugin(JApplication* app) {
 
   app->Add(new JOmniFactoryGeneratorT<SecondaryVerticesHelix_factory>(
       "SecondaryVerticesHelix", {"PrimaryVertices", "ReconstructedParticles"},
-      {"SecondaryVerticesHelix"}, {}, app));
+      {"SecondaryVerticesHelix", "SecondaryV0sHelix"}, {}, app));
 
   // Truthiness metric for event quality assessment
   app->Add(new JOmniFactoryGeneratorT<Truthiness_factory>(
@@ -359,6 +359,6 @@ void InitPlugin(JApplication* app) {
       {"Truthiness"}, {}, app));
   app->Add(new JOmniFactoryGeneratorT<SecondaryVertexKFParticle_factory>(
       "SecondaryVertexKFParticle", {"PrimaryVertices", "ReconstructedParticles"},
-      {"SecondaryVerticesKFParticle"}, {}, app));
+      {"SecondaryVerticesKFParticle", "SecondaryV0sKFParticle"}, {}, app));
 }
 } // extern "C"
